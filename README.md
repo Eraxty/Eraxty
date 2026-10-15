@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m currently working on: Project Atlas, a Usenet indexer  
+I’m currently working on: Project strubot
 looking to collaborate on: Open-source projects  
 Ask me anything about: Linux, gaming & programming  
 
@@ -17,11 +17,5 @@ Fun fact: I make way too many projects at 2 AM
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Eraxty&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-### 🔝 Support Here
-https://patreon.com/Eraxty?utm_medium=unknown&utm_source=join_link&utm_campaign=creatorshare_creator&utm_content=copyLink
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
